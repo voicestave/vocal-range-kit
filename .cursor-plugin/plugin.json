@@ -1,0 +1,12 @@
+{
+  "name": "voicestave-vocal-range-kit",
+  "version": "0.1.0",
+  "description": "Concert-pitch Hz/MIDI math, vocal range span calculator, and voice-type classifier from VoiceStave (https://voicestave.com/).",
+  "homepage": "https://voicestave.com/",
+  "mcpServers": {
+    "vocal-range-kit": {
+      "command": "node",
+      "args": ["mcp-server.mjs"]
+    }
+  }
+}

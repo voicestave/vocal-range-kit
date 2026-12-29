@@ -1,0 +1,27 @@
+{
+  "name": "@voicestave/vocal-range-kit",
+  "version": "0.1.0",
+  "description": "Zero-dependency concert-pitch math, vocal range classification, CLI, and stdio MCP server companion to VoiceStave (voicestave.com).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://voicestave.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/voicestave/vocal-range-kit.git"
+  },
+  "bin": {
+    "vocal-range-kit": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node bin/cli.mjs range G2 G4 >/dev/null && node bin/cli.mjs hz 261.63 >/dev/null && echo OK",
+    "mcp": "node mcp-server.mjs"
+  },
+  "keywords": [
+    "vocal-range",
+    "pitch-detection",
+    "music-theory",
+    "voice-type",
+    "web-audio",
+    "mcp"
+  ]
+}

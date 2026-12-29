@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vocal Range Kit — Concert Pitch &amp; Voice Type Reference — VoiceStave</title>
+  <meta name="description" content="Open-source Go library, CLI, and MCP reference for A4=440 Hz pitch math, vocal range spans, and voice-type tessitura boundaries by VoiceStave." />
+  <style>
+    body{margin:0;background:#FAFAFA;color:#141413;font:16px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    .hb-shell{display:grid;grid-template-columns:270px 1fr;min-height:100vh}
+    .hb-rail{border-right:1px solid rgba(20,20,19,.12);padding:34px 26px;background:#F4F4F1}
+    .hb-brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:#141413;text-decoration:none}
+    .hb-mark{width:26px;height:26px;color:#D94E2A;display:inline-block}
+    .hb-mark svg{width:100%;height:100%;display:block}
+    .hb-nav{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-direction:column;gap:9px}
+    .hb-nav a{color:#141413;text-decoration:none;font-size:14px;opacity:.84}
+    .hb-nav a:hover{color:#D94E2A;opacity:1}
+    .hb-main{padding:46px 54px;max-width:800px}
+    .hb-main h1{font-size:36px;line-height:1.12;letter-spacing:-.025em;margin:0 0 14px}
+    .hb-main h2{font-size:20px;margin:30px 0 10px;letter-spacing:-.015em}
+    .hb-cta{display:inline-block;margin:14px 0 26px;padding:11px 20px;background:#D94E2A;color:#fff;text-decoration:none;font-weight:600;border-radius:6px}
+    .hb-code{background:rgba(20,20,19,.05);padding:14px 16px;border-radius:6px;overflow-x:auto;font-family:ui-monospace,SFMono-Regular,monospace;font-size:13.5px}
+    table{width:100%;border-collapse:collapse;margin:14px 0 22px;font-size:14.5px}
+    th,td{text-align:left;padding:8px 10px;border-bottom:1px solid rgba(20,20,19,.12)}
+    th{font-weight:600;color:#141413}
+    a{color:#D94E2A}
+    @media(max-width:780px){.hb-shell{grid-template-columns:1fr}.hb-rail{border-right:0;border-bottom:1px solid rgba(20,20,19,.12)}.hb-main{padding:28px 20px}}
+  </style>
+</head>
+<body>
+  <div class="hb-shell">
+    <aside class="hb-rail">
+      <a class="hb-brand" href="https://voicestave.com/"><span class="hb-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none"><path fill="currentColor" d="M5.5 14h2A1.5 1.5 0 0 1 9 15.5v11A1.5 1.5 0 0 1 7.5 28h-2A1.5 1.5 0 0 1 4 26.5v-11A1.5 1.5 0 0 1 5.5 14Z"/><path fill="currentColor" d="M14.5 9h3A1.5 1.5 0 0 1 19 10.5v11A1.5 1.5 0 0 1 17.5 23h-3A1.5 1.5 0 0 1 13 21.5v-11A1.5 1.5 0 0 1 14.5 9Z"/><path fill="currentColor" d="M24.5 4h2A1.5 1.5 0 0 1 28 5.5v11A1.5 1.5 0 0 1 26.5 18h-2A1.5 1.5 0 0 1 23 16.5v-11A1.5 1.5 0 0 1 24.5 4Z"/></svg></span><span>VoiceStave</span></a>
+      <ul class="hb-nav">
+        <li><a href="https://voicestave.com/">Vocal Range Test</a></li>
+        <li><a href="https://voicestave.com/rate-my-singing">Rate My Singing</a></li>
+        <li><a href="https://voicestave.com/perfect-pitch-test">Perfect Pitch Test</a></li>
+        <li><a href="https://voicestave.com/tone-deaf-test">Tone Deaf Test</a></li>
+        <li><a href="https://voicestave.com/voice-type-test">Voice Type Test</a></li>
+        <li><a href="https://voicestave.com/voice-pitch-test">Speaking Voice Pitch Test</a></li>
+        <li><a href="https://voicestave.com/rhythm-test">Rhythm &amp; Timing Test</a></li>
+        <li><a href="https://voicestave.com/singing-pitch-accuracy-test">Singing Pitch Accuracy Drill</a></li>
+        <li><a href="https://voicestave.com/voice-age-test">Acoustic Voice Resonance</a></li>
+        <li><a href="https://voicestave.com/voice-frequency-analyzer">Voice Frequency Analyzer</a></li>
+        <li><a href="https://voicestave.com/vocal-range-calculator">Vocal Range Calculator</a></li>
+        <li><a href="https://voicestave.com/famous-singer-vocal-ranges">Famous Singer Ranges</a></li>
+        <li><a href="https://voicestave.com/about">About VoiceStave</a></li>
+        <li><a href="https://voicestave.com/privacy">Privacy (Zero Mic Upload)</a></li>
+        <li><a href="https://github.com/voicestave/vocal-range-kit">Source on GitHub</a></li>
+      </ul>
+    </aside>
+    <main class="hb-main">
+      <h1>Vocal Range Kit</h1>
+      <p>Zero-dependency MIT-licensed Go library, Node CLI, and stdio MCP server implementing concert-pitch math (A4 = 440 Hz), vocal range span calculation, voice-type overlap scoring, and cent-accuracy intonation metrics for <a href="https://voicestave.com/">VoiceStave</a>.</p>
+      <a class="hb-cta" href="https://voicestave.com/">Try the Live Vocal Range Test</a>
+      <h2>Quick Install &amp; CLI</h2>
+      <pre class="hb-code"><code>go get github.com/voicestave/vocal-range-kit@v0.1.0
+node bin/cli.mjs range E2 G4
+node bin/cli.mjs hz 261.63</code></pre>
+      <h2>Standard Voice Type Bounds (Equal Temperament, A4 = 440 Hz)</h2>
+      <table>
+        <thead><tr><th>Voice Type</th><th>Full Range</th><th>Typical Tessitura</th><th>Boundary Hz</th></tr></thead>
+        <tbody>
+          <tr><td>Bass</td><td>E2 – E4</td><td>G2 – B3</td><td>82.41 – 329.63 Hz</td></tr>
+          <tr><td>Baritone</td><td>G2 – G4</td><td>B2 – D4</td><td>98.00 – 392.00 Hz</td></tr>
+          <tr><td>Tenor</td><td>C3 – C5</td><td>E3 – G4</td><td>130.81 – 523.25 Hz</td></tr>
+          <tr><td>Countertenor</td><td>G3 – E5</td><td>B3 – C5</td><td>196.00 – 659.25 Hz</td></tr>
+          <tr><td>Alto</td><td>F3 – F5</td><td>A3 – C5</td><td>174.61 – 698.46 Hz</td></tr>
+          <tr><td>Mezzo-Soprano</td><td>A3 – A5</td><td>C4 – E5</td><td>220.00 – 880.00 Hz</td></tr>
+          <tr><td>Soprano</td><td>C4 – C6</td><td>E4 – G5</td><td>261.63 – 1046.50 Hz</td></tr>
+        </tbody>
+      </table>
+      <h2>Browser-Native Web Audio Suite</h2>
+      <p>Need live microphone pitch tracking (McLeod Pitch Method + 55–2400 Hz voice bandpass + multi-frame octave-jump guard) or a quiet mic-free harmonic piano keyboard? Use the browser-native tools directly at <a href="https://voicestave.com/">voicestave.com</a> — all audio stays strictly inside local browser memory with zero uploads.</p>
+    </main>
+  </div>
+</body>
+</html>
