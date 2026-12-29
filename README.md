@@ -66,6 +66,8 @@ node mcp-server.mjs
 - Go Package Documentation: [pkg.go.dev/github.com/voicestave/vocal-range-kit](https://pkg.go.dev/github.com/voicestave/vocal-range-kit)
 - Package Security Mirror: [socket.dev/go/package/github.com/voicestave/vocal-range-kit](https://socket.dev/go/package/github.com/voicestave/vocal-range-kit)
 
+- Technical Reference Note: [Vocal Range & Concert Pitch Reference (Telegraph)](https://telegra.ph/Vocal-Range-Classification-Concert-Pitch-Math--Voice-Type-Tessitura-Reference-12-29)
+
 ## License
 
 MIT © 2026 [VoiceStave](https://voicestave.com/) (`support@voicestave.com`)
