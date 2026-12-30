@@ -71,3 +71,11 @@ node mcp-server.mjs
 ## License
 
 MIT © 2026 [VoiceStave](https://voicestave.com/) (`support@voicestave.com`)
+
+## Documentation & Live Mirrors
+
+- **Read the Docs**: https://vocal-range-kit.readthedocs.io/en/latest/
+- **Vocal Acoustics Notes (Blogger)**: https://voicestave-notes.blogspot.com/2026/12/tessitura-vs-extreme-vocal-range-how.html
+- **Web Audio Autocorrelation Notes (Mataroa)**: https://voicestave.mataroa.blog/blog/measuring-vocal-range-accurately-in-the-browser-with-web-audio-autocorrelation/
+- **Glama MCP Directory**: https://glama.ai/mcp/servers/voicestave/vocal-range-kit
+- **WebsiteLaunches Profile**: https://websitelaunches.com/site/voicestave.com
