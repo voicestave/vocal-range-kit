@@ -1,0 +1,11 @@
+site_name: VoiceStave Vocal Range & Pitch Math Docs
+site_description: Concert-pitch math (A4=440 Hz), vocal range span calculation, voice-type tessitura overlaps, and cent-accuracy grading for VoiceStave.
+site_url: https://vocal-range-kit.readthedocs.io/en/latest/
+repo_url: https://github.com/voicestave/vocal-range-kit
+docs_dir: rtd-docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Voice-Type Tessitura Reference: voice-types.md
+  - Web Audio Pitch & Ear Drills: pitch-drills.md
